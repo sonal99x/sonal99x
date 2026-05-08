@@ -1,97 +1,91 @@
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Sonal Fernando</h1>
-<h3 align="center">Passionate Full Stack Developer from Sri Lanka 🇱🇰</h3>
+<h1 align="center">
+  Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35" />, I'm Sonal Fernando
+</h1>
+<h3 align="center">
+  Founder & CEO @ <a href="https://nextidelabs.com" target="_blank">Nextide Labs</a> | Full Stack Developer from Sri Lanka <img src="https://img.icons8.com/color/48/sri-lanka-circular.png" width="22" style="vertical-align: middle;" />
+</h3>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sonal99x&label=Profile%20views&color=0e75b6&style=flat" alt="sonal99x" />
-  <a href="https://linkedin.com/in/sonal-fernando"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/sonal99x"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat&logo=Twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://instagram.com/sonal99x"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sonal99x&label=Profile%20views&color=0D1117&style=for-the-badge" alt="sonal99x" />
+  <a href="https://linkedin.com/in/sonal-fernando"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/sonal99x"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://instagram.com/sonal99x"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://nextidelabs.com"><img src="https://img.shields.io/badge/Website-nextidelabs.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </div>
 
+<br/>
+<br/>
+
+<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+### <img src="https://img.icons8.com/fluency/48/business-network.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> About Me
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/briefcase.png" width="20" style="vertical-align: middle;"/> <b>Currently working on:</b> Founder & CEO at <a href="https://nextidelabs.com"><b>Nextide Labs</b></a><br/><br/>
+  <img src="https://img.icons8.com/color/48/learning.png" width="20" style="vertical-align: middle;"/> <b>Currently learning:</b> MCP (Model Context Protocol) and AI Agent Technologies<br/><br/>
+  <img src="https://img.icons8.com/color/48/group-background-selected.png" width="20" style="vertical-align: middle;"/> <b>Looking to collaborate on:</b> Full Stack Development projects<br/><br/>
+  <img src="https://img.icons8.com/color/48/chat--v1.png" width="20" style="vertical-align: middle;"/> <b>Ask me about:</b> JavaScript, React, Node.js, Angular, Tech Entrepreneurship<br/><br/>
+  <img src="https://img.icons8.com/color/48/new-post.png" width="20" style="vertical-align: middle;"/> <b>Reach me at:</b> sonalshaminda99x@gmail.com<br/><br/>
+  <img src="https://img.icons8.com/color/48/idea.png" width="20" style="vertical-align: middle;"/> <b>Fun fact:</b> <em>“If you want some code, ask from your dad!”</em>
+</p>
+
+<br clear="both" />
+<br />
+
 ---
 
-<table align="center" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="60%" style="border: none;">
-      ### 🚀 About Me
-      - 🔭 Currently working on **Nextide**
-      - 🌱 Currently learning **Next.js, Node.js, Angular**
-      - 👯 Looking to collaborate on **Full Stack Development projects**
-      - 💬 Ask me about **JavaScript, React, Node.js, Angular**
-      - 📫 Reach me at **sonalshaminda99x@gmail.com**
-      - ⚡ Fun fact: *“If you want some code, ask from your dad!” 😄*
-    </td>
-    <td width="40%" style="border: none; text-align: center;">
-      <img alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-    </td>
-  </tr>
-</table>
+### <img src="https://img.icons8.com/fluency/48/settings.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> Languages and Tools
 
----
-
-### 🛠 Languages and Tools:
-
-#### 🌐 Frontend & Core Languages
+#### <img src="https://img.icons8.com/fluency/48/monitor--v1.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Frontend Development
 <p align="left">
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css,tailwind,bootstrap" alt="Frontend skills" />
+  </a>
 </p>
 
-#### ⚙️ Backend & Programming
+#### <img src="https://img.icons8.com/fluency/48/console.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Backend & Programming
 <p align="left">
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python" alt="Backend skills" />
+  </a>
 </p>
 
-#### 🗄️ Databases & Cloud
+#### <img src="https://img.icons8.com/fluency/48/database.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Databases & Cloud
 <p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws" alt="Databases and Cloud" />
+  </a>
 </p>
 
-#### 🔧 Tools & Architecture
+#### <img src="https://img.icons8.com/fluency/48/toolbox.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Tools & Architecture
 <p align="left">
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" alt="Tools and Architecture" />
+  </a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sonal99x&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sonal99x&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-  <br/>
+### <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sonal99x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sonal99x&show_icons=true&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sonal99x&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
+</p>
 
 ---
 
-<h3 align="center">Thanks for visiting my profile! 😊</h3>
+<h3 align="center">Thanks for visiting my profile!</h3>
 <p align="center">
   <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
   <br />
-  <em><b>I love connecting with people</b> — feel free to say hi! 👋</em>
+  <em><b>I love connecting with people</b> — feel free to say hi!</em> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="22" style="vertical-align: middle;"/>
 </p>
-```
