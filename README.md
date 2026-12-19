@@ -1,91 +1,78 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC800,100:121826&height=220&section=header&text=Sonal%20Fernando&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Engineer%20%7C%20Sri%20Lanka&descAlignY=58&descSize=18" alt="Sonal Fernando" />
+</div>
+
+<div align="center">
+  <a href="https://sonalfernando.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=800&color=FFC800&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sonal+Fernando+%F0%9F%91%8B;Full+Stack+Developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;I+build+Next.js+%2B+React+web+apps;Learning+MCP+%26+AI+Agents+%F0%9F%A4%96;Let's+build+something+great+together" alt="Typing animation" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=sonal99x&label=Profile%20views&color=121826&style=for-the-badge" alt="views" />
+  <a href="https://sonalfernando.com"><img src="https://img.shields.io/badge/Portfolio-sonalfernando.com-FFC800?style=for-the-badge&logo=googlechrome&logoColor=121826" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sonal-fernando"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/sonal99x"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/sonal99x"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
-<h1 align="center">
-  Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35" />, I'm Sonal Fernando
-</h1>
-<h3 align="center">
-  Founder & CEO @ <a href="https://nextidelabs.com" target="_blank">Nextide Labs</a> | Full Stack Developer from Sri Lanka <img src="https://img.icons8.com/color/48/sri-lanka-circular.png" width="22" style="vertical-align: middle;" />
-</h3>
+---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sonal99x&label=Profile%20views&color=0D1117&style=for-the-badge" alt="sonal99x" />
-  <a href="https://linkedin.com/in/sonal-fernando"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/sonal99x"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://instagram.com/sonal99x"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://nextidelabs.com"><img src="https://img.shields.io/badge/Website-nextidelabs.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-</div>
+### 👨‍💻 About Me
 
-<br/>
-<br/>
+<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-### <img src="https://img.icons8.com/fluency/48/business-network.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> About Me
-
-<p align="left">
-  <img src="https://img.icons8.com/color/48/briefcase.png" width="20" style="vertical-align: middle;"/> <b>Currently working on:</b> Founder & CEO at <a href="https://nextidelabs.com"><b>Nextide Labs</b></a><br/><br/>
-  <img src="https://img.icons8.com/color/48/learning.png" width="20" style="vertical-align: middle;"/> <b>Currently learning:</b> MCP (Model Context Protocol) and AI Agent Technologies<br/><br/>
-  <img src="https://img.icons8.com/color/48/group-background-selected.png" width="20" style="vertical-align: middle;"/> <b>Looking to collaborate on:</b> Full Stack Development projects<br/><br/>
-  <img src="https://img.icons8.com/color/48/chat--v1.png" width="20" style="vertical-align: middle;"/> <b>Ask me about:</b> JavaScript, React, Node.js, Angular, Tech Entrepreneurship<br/><br/>
-  <img src="https://img.icons8.com/color/48/new-post.png" width="20" style="vertical-align: middle;"/> <b>Reach me at:</b> sonalshaminda99x@gmail.com<br/><br/>
-  <img src="https://img.icons8.com/color/48/idea.png" width="20" style="vertical-align: middle;"/> <b>Fun fact:</b> <em>“If you want some code, ask from your dad!”</em>
-</p>
+- 🚀 **Currently working on:** Founder & CEO at [Nextide Labs](https://nextidelabs.com)
+- 🧠 **Currently learning:** MCP (Model Context Protocol) and AI Agent technologies
+- 🤝 **Looking to collaborate on:** Full Stack Development projects
+- 💬 **Ask me about:** JavaScript, React, Next.js, Node.js, Angular, Tech Entrepreneurship
+- 📫 **Reach me at:** [sonalshaminda99x@gmail.com](mailto:sonalshaminda99x@gmail.com)
+- ⚡ **Fun fact:** *"If you want some code, ask from your dad!"*
 
 <br clear="both" />
-<br />
 
 ---
 
-### <img src="https://img.icons8.com/fluency/48/settings.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> Languages and Tools
+### 🛠️ Languages & Tools
 
-#### <img src="https://img.icons8.com/fluency/48/monitor--v1.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Frontend Development
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css,tailwind,bootstrap" alt="Frontend skills" />
-  </a>
-</p>
-
-#### <img src="https://img.icons8.com/fluency/48/console.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Backend & Programming
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python" alt="Backend skills" />
-  </a>
-</p>
-
-#### <img src="https://img.icons8.com/fluency/48/database.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Databases & Cloud
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws" alt="Databases and Cloud" />
-  </a>
-</p>
-
-#### <img src="https://img.icons8.com/fluency/48/toolbox.png" width="24" style="vertical-align: middle; margin-right: 5px;"/> Tools & Architecture
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma" alt="Tools and Architecture" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,html,css,tailwind,nodejs,express,java,spring,python&perline=13" alt="Skills" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws,git,github,docker,postman,figma&perline=10" alt="Tools" />
+</div>
 
 ---
 
-### <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="28" style="vertical-align: middle; margin-right: 5px;"/> GitHub Stats
+### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sonal99x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sonal99x&show_icons=true&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sonal99x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FFC800&icon_color=FFC800" alt="Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=sonal99x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FFC800" alt="Top languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sonal99x&theme=tokyonight&hide_border=true&background=0D1117&ring=FFC800&fire=FFC800&currStreakLabel=FFC800" alt="Streak" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sonal99x&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sonal99x&bg_color=0D1117&color=FFC800&line=FFC800&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sonal99x&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies" />
+</div>
 
 ---
 
-<h3 align="center">Thanks for visiting my profile!</h3>
-<p align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
-  <br />
-  <em><b>I love connecting with people</b> — feel free to say hi!</em> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="22" style="vertical-align: middle;"/>
-</p>
+<div align="center">
+  <h3>Thanks for visiting! 🙌</h3>
+  <em>I love connecting with people, feel free to say hi!</em>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121826,100:FFC800&height=120&section=footer" alt="footer" />
+</div>
